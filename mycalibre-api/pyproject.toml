@@ -1,0 +1,7 @@
+[project]
+name = "mycalibre"
+version = "0.1.0"
+description = "A playful attempt to build my own books management system."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
